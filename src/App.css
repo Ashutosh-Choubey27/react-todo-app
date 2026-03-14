@@ -1,0 +1,171 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page background */
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 98vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+
+/* .todo-container {
+  background: white;
+  padding: 35px;
+  width: 520px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  margin: auto;
+} */
+
+
+.todo-container {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.2);
+   margin: auto;
+}
+
+/* Title */
+
+.todo-title {
+  text-align: center;
+  margin-top: 10px;
+  color: #f1d42f;
+  margin-bottom: 20px;
+}
+
+/* Input section */
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-text-input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #3a433c;
+  color: white;
+}
+
+.todo-text-input::placeholder
+{
+  color:#ece4e4;
+}
+.todo-text-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Add button */
+
+.add-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #5563d6;
+}
+
+/* Empty message */
+
+.empty-msg {
+  text-align: center;
+  color: rgba(16, 231, 220, 0.775);
+  margin-bottom: 10px;
+}
+
+/* Todo list */
+
+.todo-list {
+  list-style: none;
+}
+
+/* Each todo */
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #cac4c4ca;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  background: #eeeeee;
+}
+
+/* Todo text */
+
+.todo-text {
+  flex: 1;
+  font-size: 16px;
+}
+
+/* Completed */
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Buttons container */
+
+.todo-actions button {
+  margin-left: 8px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Complete button */
+
+.complete-btn {
+  background: #28a745;
+  color: white;
+}
+
+.complete-btn:hover {
+  background: #1f8c38;
+}
+
+/* Delete button */
+
+.delete-btn {
+  /* background: #de061b; */
+  color: white
+}
+
+.delete-btn:hover {
+  background: #5e1e23;
+}
